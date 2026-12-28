@@ -10,36 +10,36 @@
 ## Языки и технологии
 
 <p>
-  <a href="https://developer.mozilla.org/ru/docs/Web/HTML"><img src="assets/icons/html.svg" width="92" alt="HTML"></a>
-  <a href="https://developer.mozilla.org/ru/docs/Web/CSS"><img src="assets/icons/css.svg" width="92" alt="CSS"></a>
-  <a href="https://developer.mozilla.org/ru/docs/Web/JavaScript"><img src="assets/icons/js.svg" width="92" alt="JavaScript"></a>
-  <a href="https://www.typescriptlang.org"><img src="assets/icons/ts.svg" width="92" alt="TypeScript"></a>
-  <a href="https://react.dev"><img src="assets/icons/react.svg" width="92" alt="React"></a>
-  <a href="https://nextjs.org"><img src="assets/icons/next.svg" width="92" alt="Next.js"></a>
-  <a href="https://tailwindcss.com"><img src="assets/icons/tailwind.svg" width="92" alt="Tailwind"></a>
-  <a href="https://vite.dev"><img src="assets/icons/vite.svg" width="92" alt="Vite"></a>
-  <a href="https://threejs.org"><img src="assets/icons/three.svg" width="92" alt="Three.js"></a>
-  <a href="https://nodejs.org"><img src="assets/icons/node.svg" width="92" alt="Node.js"></a>
-  <a href="https://expressjs.com"><img src="assets/icons/express.svg" width="92" alt="Express"></a>
-  <a href="https://wordpress.org"><img src="assets/icons/wordpress.svg" width="92" alt="WordPress"></a>
+  <a href="https://developer.mozilla.org/ru/docs/Web/HTML"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/html.svg"><img src="assets/icons/html.svg" width="92" alt="HTML"></picture></a>
+  <a href="https://developer.mozilla.org/ru/docs/Web/CSS"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/css.svg"><img src="assets/icons/css.svg" width="92" alt="CSS"></picture></a>
+  <a href="https://developer.mozilla.org/ru/docs/Web/JavaScript"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/js.svg"><img src="assets/icons/js.svg" width="92" alt="JavaScript"></picture></a>
+  <a href="https://www.typescriptlang.org"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/ts.svg"><img src="assets/icons/ts.svg" width="92" alt="TypeScript"></picture></a>
+  <a href="https://react.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/react.svg"><img src="assets/icons/react.svg" width="92" alt="React"></picture></a>
+  <a href="https://nextjs.org"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/next.svg"><img src="assets/icons/next.svg" width="92" alt="Next.js"></picture></a>
+  <a href="https://tailwindcss.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/tailwind.svg"><img src="assets/icons/tailwind.svg" width="92" alt="Tailwind"></picture></a>
+  <a href="https://vite.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/vite.svg"><img src="assets/icons/vite.svg" width="92" alt="Vite"></picture></a>
+  <a href="https://threejs.org"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/three.svg"><img src="assets/icons/three.svg" width="92" alt="Three.js"></picture></a>
+  <a href="https://nodejs.org"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/node.svg"><img src="assets/icons/node.svg" width="92" alt="Node.js"></picture></a>
+  <a href="https://expressjs.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/express.svg"><img src="assets/icons/express.svg" width="92" alt="Express"></picture></a>
+  <a href="https://wordpress.org"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/wordpress.svg"><img src="assets/icons/wordpress.svg" width="92" alt="WordPress"></picture></a>
 </p>
 
 ## Нейросети
 
 <p>
-  <a href="https://claude.ai"><img src="assets/icons/claude.svg" width="92" alt="Claude"></a>
-  <a href="https://claude.com/product/claude-code"><img src="assets/icons/claudecode.svg" width="92" alt="Claude Code"></a>
-  <a href="https://gemini.google.com"><img src="assets/icons/gemini.svg" width="92" alt="Gemini"></a>
-  <a href="https://aistudio.google.com"><img src="assets/icons/aistudio.svg" width="92" alt="AI Studio"></a>
+  <a href="https://claude.ai"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/claude.svg"><img src="assets/icons/claude.svg" width="92" alt="Claude"></picture></a>
+  <a href="https://claude.com/product/claude-code"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/claudecode.svg"><img src="assets/icons/claudecode.svg" width="92" alt="Claude Code"></picture></a>
+  <a href="https://gemini.google.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/gemini.svg"><img src="assets/icons/gemini.svg" width="92" alt="Gemini"></picture></a>
+  <a href="https://aistudio.google.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/aistudio.svg"><img src="assets/icons/aistudio.svg" width="92" alt="AI Studio"></picture></a>
 </p>
 
 ## Инструменты
 
 <p>
-  <a href="https://git-scm.com"><img src="assets/icons/git.svg" width="92" alt="Git"></a>
-  <a href="https://github.com/vilgaxx-vibe?tab=repositories"><img src="assets/icons/github.svg" width="92" alt="GitHub"></a>
-  <a href="https://vercel.com"><img src="assets/icons/vercel.svg" width="92" alt="Vercel"></a>
-  <a href="https://bun.sh"><img src="assets/icons/bun.svg" width="92" alt="Bun"></a>
+  <a href="https://git-scm.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/git.svg"><img src="assets/icons/git.svg" width="92" alt="Git"></picture></a>
+  <a href="https://github.com/vilgaxx-vibe?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/github.svg"><img src="assets/icons/github.svg" width="92" alt="GitHub"></picture></a>
+  <a href="https://vercel.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/vercel.svg"><img src="assets/icons/vercel.svg" width="92" alt="Vercel"></picture></a>
+  <a href="https://bun.sh"><picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/light/bun.svg"><img src="assets/icons/bun.svg" width="92" alt="Bun"></picture></a>
 </p>
 
 ## Активность
