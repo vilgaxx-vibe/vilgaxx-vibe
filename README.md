@@ -10,36 +10,36 @@
 ## Языки и технологии
 
 <p>
-  <img src="assets/icons/html.svg" width="92" alt="HTML">
-  <img src="assets/icons/css.svg" width="92" alt="CSS">
-  <img src="assets/icons/js.svg" width="92" alt="JavaScript">
-  <img src="assets/icons/ts.svg" width="92" alt="TypeScript">
-  <img src="assets/icons/react.svg" width="92" alt="React">
-  <img src="assets/icons/next.svg" width="92" alt="Next.js">
-  <img src="assets/icons/tailwind.svg" width="92" alt="Tailwind">
-  <img src="assets/icons/vite.svg" width="92" alt="Vite">
-  <img src="assets/icons/three.svg" width="92" alt="Three.js">
-  <img src="assets/icons/node.svg" width="92" alt="Node.js">
-  <img src="assets/icons/express.svg" width="92" alt="Express">
-  <img src="assets/icons/wordpress.svg" width="92" alt="WordPress">
+  <a href="https://developer.mozilla.org/ru/docs/Web/HTML"><img src="assets/icons/html.svg" width="92" alt="HTML"></a>
+  <a href="https://developer.mozilla.org/ru/docs/Web/CSS"><img src="assets/icons/css.svg" width="92" alt="CSS"></a>
+  <a href="https://developer.mozilla.org/ru/docs/Web/JavaScript"><img src="assets/icons/js.svg" width="92" alt="JavaScript"></a>
+  <a href="https://www.typescriptlang.org"><img src="assets/icons/ts.svg" width="92" alt="TypeScript"></a>
+  <a href="https://react.dev"><img src="assets/icons/react.svg" width="92" alt="React"></a>
+  <a href="https://nextjs.org"><img src="assets/icons/next.svg" width="92" alt="Next.js"></a>
+  <a href="https://tailwindcss.com"><img src="assets/icons/tailwind.svg" width="92" alt="Tailwind"></a>
+  <a href="https://vite.dev"><img src="assets/icons/vite.svg" width="92" alt="Vite"></a>
+  <a href="https://threejs.org"><img src="assets/icons/three.svg" width="92" alt="Three.js"></a>
+  <a href="https://nodejs.org"><img src="assets/icons/node.svg" width="92" alt="Node.js"></a>
+  <a href="https://expressjs.com"><img src="assets/icons/express.svg" width="92" alt="Express"></a>
+  <a href="https://wordpress.org"><img src="assets/icons/wordpress.svg" width="92" alt="WordPress"></a>
 </p>
 
 ## Нейросети
 
 <p>
-  <img src="assets/icons/claude.svg" width="92" alt="Claude">
-  <img src="assets/icons/claudecode.svg" width="92" alt="Claude Code">
-  <img src="assets/icons/gemini.svg" width="92" alt="Gemini">
-  <img src="assets/icons/aistudio.svg" width="92" alt="AI Studio">
+  <a href="https://claude.ai"><img src="assets/icons/claude.svg" width="92" alt="Claude"></a>
+  <a href="https://claude.com/product/claude-code"><img src="assets/icons/claudecode.svg" width="92" alt="Claude Code"></a>
+  <a href="https://gemini.google.com"><img src="assets/icons/gemini.svg" width="92" alt="Gemini"></a>
+  <a href="https://aistudio.google.com"><img src="assets/icons/aistudio.svg" width="92" alt="AI Studio"></a>
 </p>
 
 ## Инструменты
 
 <p>
-  <img src="assets/icons/git.svg" width="92" alt="Git">
-  <img src="assets/icons/github.svg" width="92" alt="GitHub">
-  <img src="assets/icons/vercel.svg" width="92" alt="Vercel">
-  <img src="assets/icons/bun.svg" width="92" alt="Bun">
+  <a href="https://git-scm.com"><img src="assets/icons/git.svg" width="92" alt="Git"></a>
+  <a href="https://github.com/vilgaxx-vibe?tab=repositories"><img src="assets/icons/github.svg" width="92" alt="GitHub"></a>
+  <a href="https://vercel.com"><img src="assets/icons/vercel.svg" width="92" alt="Vercel"></a>
+  <a href="https://bun.sh"><img src="assets/icons/bun.svg" width="92" alt="Bun"></a>
 </p>
 
 ## Активность
